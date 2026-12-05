@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Алгоритмика Грозный</title>
+  <meta name="description" content="Контакты Алгоритмики в Грозном. Адрес: ул. Умара Кадырова, 21. Телефон +7 (966) 722-22-44. Яндекс.Карта.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+<header class="header">
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html" class="logo"><div class="logo-icon">A</div>Алгоритмика</a>
+      <div class="nav-links">
+        <a href="../index.html">Главная</a>
+        <a href="courses.html">Курсы</a>
+        <a href="about.html">О школе</a>
+        <a href="pricing.html">Цены</a>
+        <a href="contacts.html" class="active">Контакты</a>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px">
+        <a href="#" class="btn btn-primary" style="padding:10px 20px;font-size:0.9rem" data-modal>Пробный урок</a>
+        <button class="mobile-btn"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </div>
+</header>
+<div class="mobile-nav">
+  <a href="../index.html">Главная</a><a href="courses.html">Курсы</a><a href="about.html">О школе</a>
+  <a href="pricing.html">Цены</a><a href="contacts.html">Контакты</a>
+  <a href="#" class="btn btn-primary" style="margin-top:20px;width:100%" data-modal>Записаться</a>
+</div>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Контакты</h1>
+    <p>Запишитесь на пробный урок или приходите в филиал в Грозном</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="grid grid-2" style="gap:40px">
+      <div>
+        <h2 style="margin-bottom:20px">Форма записи</h2>
+        <form class="card" style="padding:28px">
+          <div class="form-group">
+            <label>Имя родителя *</label>
+            <input type="text" required placeholder="Как к вам обращаться">
+          </div>
+          <div class="form-group">
+            <label>Телефон *</label>
+            <input type="tel" required placeholder="+7 (___) ___-__-__">
+          </div>
+          <div class="form-group">
+            <label>Возраст ребёнка *</label>
+            <select required>
+              <option value="">Выберите</option>
+              <option>5–7 лет</option>
+              <option>8–11 лет</option>
+              <option>12–14 лет</option>
+              <option>15–17 лет</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Формат</label>
+            <select>
+              <option>Очно в Грозном</option>
+              <option>Онлайн</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Комментарий</label>
+            <textarea rows="3" placeholder="Удобное время, вопросы..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%">Записаться на бесплатный урок</button>
+        </form>
+      </div>
+
+      <div>
+        <h2 style="margin-bottom:20px">Как нас найти</h2>
+        <div class="card" style="margin-bottom:20px">
+          <h3 style="margin-bottom:12px">📍 Адреса в Грозном</h3>
+          <p><strong>ул. Умара Кадырова, 21</strong> (этаж 2)</p>
+          <p style="margin-top:8px"><strong>ул. Нурседы Хабусиевой, 54А</strong></p>
+        </div>
+        <div class="card" style="margin-bottom:20px">
+          <h3 style="margin-bottom:12px">📞 Телефон</h3>
+          <p style="font-size:1.2rem;font-weight:600"><a href="tel:+79667222244">+7 (966) 722-22-44</a></p>
+          <p style="margin-top:6px;font-size:0.9rem;color:#64748B">Также: +7 (928) 111-54-11</p>
+        </div>
+        <div class="card" style="margin-bottom:20px">
+          <h3 style="margin-bottom:12px">🕐 Режим работы</h3>
+          <p>Понедельник – Пятница: 10:00 – 19:00</p>
+        </div>
+        <div class="card">
+          <h3 style="margin-bottom:12px">💬 Мессенджеры</h3>
+          <p><a href="https://wa.me/79667222244" target="_blank">WhatsApp</a> · <a href="https://t.me/algoritmika" target="_blank">Telegram</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Яндекс.Карта -->
+<section class="section section-gray">
+  <div class="container">
+    <div class="section-header">
+      <h2>Мы на карте</h2>
+      <p>Филиал по адресу: ул. Умара Кадырова, 21, Грозный</p>
+    </div>
+    <div class="map-wrap">
+      <iframe src="https://yandex.ru/map-widget/v1/?ll=45.682%2C43.318&z=16&pt=45.682,43.318,pm2rdm&l=map" allowfullscreen></iframe>
+    </div>
+    <p style="text-align:center;margin-top:16px;font-size:0.9rem;color:#64748B">
+      Также есть филиал: ул. Нурседы Хабусиевой, 54А
+    </p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+  <div class="container">
+    <div class="section-header"><h2>Частые вопросы</h2></div>
+    <div style="max-width:700px;margin:0 auto">
+      <div class="faq-item open">
+        <button class="faq-q">Сколько стоит обучение? <span>+</span></button>
+        <div class="faq-a"><p>От 3 900 ₽ в месяц в зависимости от курса и количества занятий. Точную стоимость рассчитаем на пробном уроке.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">С какого возраста можно начинать? <span>+</span></button>
+        <div class="faq-a"><p>С 5–6 лет — игровые программы. Основные курсы рассчитаны на детей 6–17 лет.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Нужен ли опыт? <span>+</span></button>
+        <div class="faq-a"><p>Нет. Курсы подходят даже для полного новичка. На пробном уроке определим уровень.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Можно ли заниматься онлайн? <span>+</span></button>
+        <div class="faq-a"><p>Да. Есть очный формат в Грозном и онлайн-занятия с живым преподавателем.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Как записаться? <span>+</span></button>
+        <div class="faq-a"><p>Оставьте заявку на сайте, напишите в WhatsApp или позвоните по телефону +7 (966) 722-22-44.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="logo"><div class="logo-icon">A</div>Алгоритмика</a>
+        <p>Школа программирования для детей в Грозном.</p>
+      </div>
+      <div><h4>Страницы</h4><a href="courses.html">Курсы</a><a href="about.html">О школе</a><a href="pricing.html">Цены</a></div>
+      <div><h4>Телефон</h4><a href="tel:+79667222244">+7 (966) 722-22-44</a></div>
+      <div><h4>Адрес</h4><p style="font-size:0.9rem">ул. Умара Кадырова, 21</p></div>
+    </div>
+    <div class="footer-bottom"><span>© 2016–2026 Алгоритмика Грозный</span></div>
+  </div>
+</footer>
+
+<div class="modal-overlay">
+  <div class="modal">
+    <button class="modal-close">×</button>
+    <h3>Быстрая запись</h3>
+    <form>
+      <div class="form-group"><label>Имя</label><input type="text" required></div>
+      <div class="form-group"><label>Телефон</label><input type="tel" required></div>
+      <button type="submit" class="btn btn-primary" style="width:100%">Отправить</button>
+    </form>
+  </div>
+</div>
+<div class="float-btns">
+  <a href="https://wa.me/79667222244" class="float-wa" target="_blank">WA</a>
+  <a href="https://t.me/algoritmika" class="float-tg" target="_blank">TG</a>
+</div>
+<script src="../js/main.js"></script>
+</body>
+</html>
